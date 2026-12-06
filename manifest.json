@@ -1,0 +1,12 @@
+{
+  "background_color": "#1a1a1a",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "BrainShar",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "BrainShar",
+  "start_url": "/./index.html",
+  "theme_color": "#1a1a1a",
+  "description": "Приложение для разминки мозга и решения головоломок"
+}
